@@ -18,6 +18,8 @@ If you are a beginner to wordpress.com you can initiate the website with the fre
 1. After that choose the domain name for your website
 1. Your website is ready for blog writing.
 
+![Create WordPress account](https://github.com/Rakshana25/Wordpress-instructions/blob/main/Screenshot%20from%202021-10-03%2021-32-13.png)
+
 ## Step 2: Create your blog
 Once the signup process is completed. You are asked to choose the website theme. Choose the one and you are directed to the landing page of your website. The simple WordPress guide will help you to begin blogging.
  
