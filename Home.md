@@ -29,8 +29,10 @@ Once the signup process is completed. You are asked to choose the website theme.
 1. The picture for you can be chosen from the WordPress website
 1. Once the content is done, your blog is open for publishing
 
+![Webpage writing](https://github.com/Rakshana25/Wordpress-instructions/blob/main/Screenshot%20from%202021-10-03%2021-51-11.png)
+
 ## Step 3: Publish your blog
 The blog publishing can be done with the press of publish button. You can edit or remove the content whenever you want. You can edit create or edit your content from WordPress mobile application.
 
-Click to download 
-WordPress Mobile Application
+
+
