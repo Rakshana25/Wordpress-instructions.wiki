@@ -3,6 +3,8 @@ You can publish your blog on Wordpress.com. Through Wordpress.com account you ca
 * Publish your blog free
 * Add contents in a fast and simple way
 * Easy access to many themes
+![Landing Page](https://github.com/Rakshana25/Wordpress-instructions/blob/main/Screenshot%20from%202021-10-03%2020-37-55.png)
+
 ## Step 1: Set up the WordPress account
 WordPress is a platform to host a website of your own. By creating your website you can publish your blog for free. Wordpress.com has a free and paid version. When you create a website in a free plan the domain name of your website will be www.yourwebsitename.wordpress.com. If you upgrade your domain plan you can get the independent domain name. For Example www.yourwebsite.com.  
 
